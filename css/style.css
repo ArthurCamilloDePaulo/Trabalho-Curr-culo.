@@ -1,0 +1,86 @@
+/* ================== ESTILO GERAL ================== */
+body {
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif; /* Define a fonte usada no texto */
+    background-color: #f4f4f9; /* Cor de fundo da página */
+    margin: 0; /* Remove margens externas do body */
+    padding: 0; /* Remove espaçamento interno */
+    line-height: 1.6; /* Espaçamento entre as linhas de texto */
+}
+
+/* ================== CABEÇALHO ================== */
+header {
+    background: cadetblue; /* Define a cor de fundo do cabeçalho */
+    color: white; /* Define a cor do texto como branco */
+    text-align: center; /* Centraliza o conteúdo no meio da tela */
+    padding: 2rem 0; /* Adiciona espaço interno em cima e embaixo */
+}
+
+/* ================== MENU DE NAVEGAÇÃO ================== */
+nav ul {
+    display: flex; /* Deixa os itens lado a lado em linha */
+    justify-content: center; /* Centraliza os itens horizontalmente */
+    background: #333; /* Define o fundo escuro para o menu */
+    list-style: none; /* Remove as bolinhas da lista */
+    margin: 0; /* Remove margem externa */
+    padding: 0; /* Remove espaçamento interno */
+}
+nav ul li {
+    margin: 0 15px; /* Cria espaço de 15px entre cada item */
+}
+nav ul li a {
+    color: white; /* Define os links em branco */
+    text-decoration: none; /* Remove o sublinhado */
+    font-weight: bold; /* Coloca o texto em negrito */
+}
+nav ul li a:hover {
+    color: lightblue; /* Muda a cor do link ao passar o mouse */
+}
+
+/* ================== SEÇÕES ================== */
+section {
+    padding: 2rem; /* Espaçamento interno */
+    margin: 1rem; /* Espaçamento externo */
+    background: white; /* Fundo branco */
+    border-radius: 0.5rem; /* Bordas arredondadas */
+}
+
+/* ================== TABELAS ================== */
+table {
+    width: 100%; /* Faz a tabela ocupar toda a largura disponível */
+    border-collapse: collapse; /* Junta as bordas da tabela */
+    margin-top: 1rem; /* Espaçamento acima da tabela */
+}
+table, th, td {
+    border: 1px solid #333; /* Coloca borda preta na tabela, cabeçalhos e células */
+}
+th, td {
+    padding: 10px; /* Espaçamento interno dentro das células */
+    text-align: center; /* Centraliza o conteúdo */
+}
+td:hover {
+    background-color: #f0f0f0; /* Muda a cor da célula quando passa o mouse por cima */
+}
+
+/* ================== FORMULÁRIO ================== */
+form {
+    display: flex; /* Usa flexbox */
+    flex-direction: column; /* Organiza os elementos em coluna */
+}
+label {
+    margin-top: 0.5rem; /* Espaçamento acima das labels */
+}
+input, textarea {
+    padding: 0.5rem; /* Espaçamento interno dos campos */
+    margin-top: 0.3rem; /* Espaçamento acima de cada campo */
+    border-radius: 5px; /* Bordas arredondadas */
+    border: 1px solid #333; /* Borda fina em volta */
+}
+input[type="submit"] {
+    background: cadetblue; /* Cor do botão */
+    color: white; /* Texto do botão em branco */
+    cursor: pointer; /* Mostra mãozinha ao passar o mouse */
+    margin-top: 1rem; /* Espaçamento acima do botão */
+}
+input[type="submit"]:hover {
+    background: #444; /* Muda para cinza mais escuro quando o mouse passa em cima */
+}
